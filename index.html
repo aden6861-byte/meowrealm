@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>喵域傳說：米奧斯的王座｜Minecraft RPG 模組包官方網站</title>
+<meta name="description" content="《喵域傳說：米奧斯的王座》是一款獨立製作的 Minecraft Java 1.21.1 RPG 模組包。星爐熄滅、寂滅霧潮湧現，踏上拯救貓皇米奧斯陛下的旅程：7 章主線、8 個區域、21 隻 Boss 與 84 招專屬技能。">
+<meta name="keywords" content="Minecraft RPG, Minecraft 模組包, Fabric 1.21.1, 喵域傳說, 米奧斯的王座, MEOWREALM, Minecraft 劇情地圖">
+<meta name="theme-color" content="#0a0c22">
+<meta property="og:type" content="website">
+<meta property="og:title" content="喵域傳說：米奧斯的王座 — MEOWREALM">
+<meta property="og:description" content="當星爐熄滅之時，命運將由你重新點燃。一款獨立製作的 Minecraft RPG 模組包。">
+<meta property="og:image" content="https://aden6861-byte.github.io/meowrealm/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero/sky.webp">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"喵域傳說：米奧斯的王座","alternateName":"MEOWREALM — THE LOST THRONE","genre":["RPG","Adventure"],"gamePlatform":"Minecraft Java Edition 1.21.1 (Fabric)","description":"獨立製作的 Minecraft RPG 模組包：拯救貓皇米奧斯陛下、重新點亮星爐。","author":{"@type":"Person","name":"喵域傳說 開發者"}}
+</script>
+</head>
+<body>
+
+<!-- SVG 圖示 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-scroll" viewBox="0 0 24 24"><path d="M6 3h11a3 3 0 0 1 3 3v1h-4M6 3a3 3 0 0 0-3 3v1h4V6M6 3a3 3 0 0 1 3 3v12a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3v-1H11"/><path d="M12 9h5M12 13h5"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></symbol>
+    <symbol id="i-skull" viewBox="0 0 24 24"><path d="M12 3a8 8 0 0 0-5 14.2V20h10v-2.8A8 8 0 0 0 12 3z"/><circle cx="9" cy="11" r="1.6"/><circle cx="15" cy="11" r="1.6"/><path d="M10 20v-2M14 20v-2"/></symbol>
+    <symbol id="i-gate" viewBox="0 0 24 24"><path d="M4 21V9a8 8 0 0 1 16 0v12"/><path d="M8 21V10a4 4 0 0 1 8 0v11M2 21h20"/></symbol>
+    <symbol id="i-sword" viewBox="0 0 24 24"><path d="M14 4h6v6L9 21l-3-3z"/><path d="M5 14l5 5M3 21l3-3"/></symbol>
+    <symbol id="i-rune" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3l3 9-3 9-3-9z"/><path d="M3 12h18"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l2.6 6.9L22 9.5l-5.6 4.7L18.2 22 12 18l-6.2 4 1.8-7.8L2 9.5l7.4-.6z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-discord" viewBox="0 0 24 24"><path d="M7 7.5c3-1.5 7-1.5 10 0M7 16.5c3 1.5 7 1.5 10 0M6 7.5L4 15l3 2.5M18 7.5l2 7.5-3 2.5"/><circle cx="9.5" cy="12.5" r="1.2"/><circle cx="14.5" cy="12.5" r="1.2"/></symbol>
+    <symbol id="i-bug" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="13" rx="5"/><path d="M12 7v13M3 12h4M17 12h4M4 7l3 2M20 7l-3 2M4 18l3-2M20 18l-3-2M9 4l1.5 3M15 4l-1.5 3"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></symbol>
+    <symbol id="i-feather" viewBox="0 0 24 24"><path d="M20 4C11 4 6 9 6 18M6 18l-2 2M20 4c0 8-5 12-11 12M10 12h6"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">跳到主要內容</a>
+
+<!-- 導覽列 -->
+<header class="nav" id="nav">
+  <a class="nav-brand" href="#home" aria-label="喵域傳說 首頁">
+    <img src="img/emblem.webp" alt="" width="34" height="34">
+    <span><b>喵域傳說</b><small>MEOWREALM</small></span>
+  </a>
+  <nav class="nav-links" id="navLinks" aria-label="主要導覽">
+    <a href="#home">HOME</a>
+    <a href="#lore">LORE</a>
+    <a href="#features">FEATURES</a>
+    <a href="#world">WORLD</a>
+    <a href="#bestiary">BESTIARY</a>
+    <a href="#download">DOWNLOAD</a>
+    <a href="#updates">UPDATES</a>
+    <a href="#support">SUPPORT</a>
+    <a href="#community">COMMUNITY</a>
+  </nav>
+  <a class="nav-cta" href="#download"><svg><use href="#i-download"/></svg>下載</a>
+  <button class="nav-toggle" id="navToggle" aria-label="開啟選單" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+</header>
+
+<main id="main">
+
+<!-- 01 HERO -->
+<section class="hero" id="home">
+  <div class="hero-scene" aria-hidden="true">
+    <div class="layer l-sky" data-depth="0.02"><img src="img/hero/sky.webp" alt=""></div>
+    <canvas class="hero-stars" id="heroStars"></canvas>
+    <div class="layer l-cloud-far" data-depth="0.05"><img src="img/hero/cloud_far.webp" alt=""></div>
+    <div class="layer l-castle" data-depth="0.09"><img src="img/hero/castle.webp" alt=""><i class="castle-glow"></i></div>
+    <div class="layer l-cloud-near" data-depth="0.14"><img src="img/hero/cloud_near.webp" alt=""></div>
+    <div class="layer l-veil" data-depth="0.2"><img src="img/hero/veil.webp" alt=""></div>
+    <div class="hero-fade"></div>
+  </div>
+  <div class="hero-inner">
+    <h1 class="hero-logo"><img src="img/logo.webp" alt="喵域傳說：米奧斯的王座 MEOWREALM — THE LOST THRONE" width="614" height="326"></h1>
+    <p class="hero-tagline" id="heroTagline">當星爐熄滅之時，命運將由你重新點燃。</p>
+    <p class="hero-intro">一款獨立製作的 Minecraft RPG 模組包。星爐接連黯淡、寂滅霧潮席捲大地，貓皇米奧斯陛下消失在災厄之中。從偏遠的微光村出發，踏上拯救陛下的旅程。</p>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="#lore"><span>開始冒險</span><svg><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-ghost" href="#download"><svg><use href="#i-download"/></svg><span>下載遊戲</span></a>
+    </div>
+    <ul class="hero-meta" id="heroMeta"></ul>
+  </div>
+  <a class="scroll-hint" href="#lore" aria-label="往下捲動"><span></span></a>
+</section>
+
+<!-- 02 LORE -->
+<section class="section lore" id="lore">
+  <div class="fog fog-a" aria-hidden="true"></div>
+  <div class="fog fog-b" aria-hidden="true"></div>
+  <header class="sec-head reveal">
+    <span class="sec-num">01 — LORE</span>
+    <h2>星辰逐漸黯淡，<br>世界等待著新的守護者。</h2>
+  </header>
+  <div class="lore-wrap">
+    <div class="lore-visual" aria-hidden="true">
+      <div class="lore-frame">
+        <div class="lore-imgs" id="loreImgs"></div>
+        <svg class="rune-ring" viewBox="0 0 200 200"><circle cx="100" cy="100" r="92"/><circle cx="100" cy="100" r="78" stroke-dasharray="2 6"/><path id="runePath" d="M100 15a85 85 0 1 1 0 170a85 85 0 1 1 0-170" fill="none" stroke="none"/><text><textPath href="#runePath">ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ ᚷ ᚹ ᚺ ᚾ ᛁ ᛃ ᛇ ᛈ ᛉ ᛊ ᛏ ᛒ ᛖ ᛗ ᛚ ᛜ ᛞ ᛟ ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ</textPath></text></svg>
+        <div class="lore-progress" id="loreProgress"></div>
+      </div>
+    </div>
+    <div class="lore-steps" id="loreSteps"></div>
+  </div>
+</section>
+
+<!-- 03 FEATURES -->
+<section class="section features" id="features">
+  <header class="sec-head reveal">
+    <span class="sec-num">02 — FEATURES</span>
+    <h2>這不只是模組包，<br>是一段完整的冒險。</h2>
+    <p>每一個系統都為了同一個故事而存在。</p>
+  </header>
+  <div class="feature-grid" id="featureGrid"></div>
+</section>
+
+<!-- 04 WORLD -->
+<section class="section world" id="world">
+  <header class="sec-head reveal">
+    <span class="sec-num">03 — WORLD</span>
+    <h2>以微光村為中心，<br>世界一圈圈向外延伸。</h2>
+    <p>越往外走，怪物越強。點選星圖上的區域查看詳情。</p>
+  </header>
+  <div class="world-wrap reveal">
+    <div class="world-map" id="worldMap" role="tablist" aria-label="世界區域"></div>
+    <article class="world-panel" id="worldPanel" aria-live="polite"></article>
+  </div>
+</section>
+
+<!-- 05 BESTIARY -->
+<section class="section bestiary" id="bestiary">
+  <header class="sec-head reveal">
+    <span class="sec-num">04 — BESTIARY</span>
+    <h2>霧潮喚醒的強敵</h2>
+    <p>21 隻 Boss，84 招專屬技能。每一招大招都有自己的破解方式。</p>
+  </header>
+  <div class="bestiary-bar reveal">
+    <div class="filters" id="bossFilters" role="tablist" aria-label="依區域篩選"></div>
+    <label class="spoiler-toggle"><input type="checkbox" id="spoilerToggle"><span></span>顯示終章劇透</label>
+  </div>
+  <div class="boss-grid" id="bossGrid"></div>
+</section>
+
+<!-- 06 DOWNLOAD -->
+<section class="section download" id="download">
+  <header class="sec-head reveal">
+    <span class="sec-num">05 — DOWNLOAD</span>
+    <h2>踏入星域</h2>
+    <p>專用啟動器會自動安裝 Fabric 與所有模組，第一次安裝只需要幾分鐘。</p>
+  </header>
+  <div class="dl-hero reveal">
+    <div class="dl-version" id="dlVersion"></div>
+    <div class="dl-buttons" id="dlButtons"></div>
+  </div>
+  <div class="dl-grid">
+    <article class="panel reveal">
+      <h3><span class="panel-num">A</span>安裝指南</h3>
+      <ol class="steps">
+        <li><b>準備帳號</b>確認電腦裝有官方 Minecraft 啟動器，並用正版 Java 版帳號登入過一次。</li>
+        <li><b>解壓縮</b>把試玩包解壓縮到任意資料夾（不要直接在壓縮檔裡執行）。</li>
+        <li><b>執行啟動器</b>開啟 <code>MeowrealmLauncher.exe</code>，按「開始下載冒險」。如果 Windows 跳出保護提示，點「其他資訊」→「仍要執行」。</li>
+        <li><b>自動安裝</b>啟動器會安裝 Fabric、模組、小地圖與光影，並在官方啟動器建立「喵域傳說」設定檔。</li>
+        <li><b>開始遊戲</b>在官方啟動器選「喵域傳說」設定檔按「遊玩」。<span id="serverInfo"></span></li>
+      </ol>
+    </article>
+    <article class="panel reveal">
+      <h3><span class="panel-num">B</span>系統需求</h3>
+      <dl class="reqs">
+        <dt>作業系統</dt><dd>Windows 10 / 11（專用啟動器）</dd>
+        <dt>遊戲</dt><dd>正版 Minecraft Java 版</dd>
+        <dt>記憶體</dt><dd>建議 8 GB 以上（遊戲使用 4～8 GB）</dd>
+        <dt>Java</dt><dd>官方啟動器內建的 Java 21</dd>
+        <dt>網路</dt><dd>第一次安裝需要下載模組</dd>
+      </dl>
+    </article>
+    <article class="panel reveal">
+      <h3><span class="panel-num">C</span>新手入門</h3>
+      <p class="panel-lead">跟著主線任務與綠色光點走，就能找到各區的休息站與任務地點。</p>
+      <ul class="keys" id="keyList"></ul>
+    </article>
+  </div>
+  <div class="faq-wrap" id="faq">
+    <header class="sec-head small reveal">
+      <span class="sec-num">FAQ</span>
+      <h2>常見問題</h2>
+    </header>
+    <div class="faq" id="faqList"></div>
+  </div>
+</section>
+
+<!-- 07 UPDATES -->
+<section class="section updates" id="updates">
+  <header class="sec-head reveal">
+    <span class="sec-num">06 — UPDATES</span>
+    <h2>更新日誌</h2>
+    <p>這個世界一直在成長。每一次更新，都是旅程的一塊新拼圖。</p>
+  </header>
+  <div class="tag-legend reveal" id="tagLegend"></div>
+  <ol class="timeline" id="timeline"></ol>
+  <div class="center reveal"><button class="btn btn-ghost" id="moreUpdates"><span>顯示較早的版本</span></button></div>
+</section>
+
+<!-- 08 SUPPORT -->
+<section class="section support" id="support">
+  <div class="support-glow" aria-hidden="true"></div>
+  <div class="support-inner">
+    <div class="forge reveal" aria-hidden="true">
+      <div class="forge-ring r1"></div><div class="forge-ring r2"></div><div class="forge-ring r3"></div>
+      <div class="forge-core"><img src="img/emblem.webp" alt="" width="96" height="96"></div>
+    </div>
+    <div class="support-text">
+      <span class="sec-num reveal">07 — SUPPORT</span>
+      <h2 class="reveal">「每一段冒險，都因為有人願意同行而變得更加精彩。」</h2>
+      <div class="support-copy reveal">
+        <p>這個世界仍在持續建造，故事也還沒有結束。</p>
+        <p>如果你喜歡這個模組包，並希望它能繼續成長，你可以自由選擇支持開發。</p>
+        <p>你的支持將成為創作旅程的一份鼓勵，讓這個世界有機會持續擴展，讓更多故事、冒險與未知的領域逐漸成形。</p>
+        <p>無論是否支持，都歡迎你踏入這片世界。</p>
+        <p class="thanks">感謝每一位冒險者的到來。</p>
+      </div>
+      <div class="support-action reveal">
+        <a class="btn btn-warm" id="supportBtn" href="#" target="_blank" rel="noopener"><svg><use href="#i-heart"/></svg><span>支持這段冒險</span></a>
+        <p class="fine">完全自願，沒有任何回饋義務。你的支持不會影響遊戲體驗。</p>
+      </div>
+      <ul class="support-alt reveal">
+        <li><b>分享給朋友</b>帶一位新的冒險者來到喵域</li>
+        <li><b>回報 Bug</b>讓世界更穩定</li>
+        <li><b>留下心得</b>告訴創作者你喜歡什麼</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 09 COMMUNITY -->
+<section class="section community" id="community">
+  <header class="sec-head reveal">
+    <span class="sec-num">08 — COMMUNITY</span>
+    <h2>冒險者聚集地</h2>
+    <p>公會大廳的燈一直亮著。來分享你的冒險、回報問題，或只是聊聊天。</p>
+  </header>
+  <div class="guild-grid" id="guildGrid"></div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="img/logo.webp" alt="喵域傳說：米奧斯的王座" width="240" height="127" loading="lazy">
+      <p>一位創作者正在逐步打造的 Minecraft RPG 世界。</p>
+    </div>
+    <nav class="footer-links" aria-label="頁尾導覽">
+      <a href="#lore">世界觀</a><a href="#features">遊戲特色</a><a href="#world">冒險世界</a><a href="#bestiary">Boss 圖鑑</a>
+      <a href="#download">下載</a><a href="#faq">FAQ</a><a href="#updates">更新日誌</a><a href="#support">支持開發</a><a href="#community">社群</a>
+    </nav>
+  </div>
+  <p class="legal">非官方 Minecraft 產品。未經 Mojang 或 Microsoft 認可，也與 Mojang 或 Microsoft 無關。<br>Minecraft 是 Mojang Synergies AB 的商標。 <span id="footVer"></span></p>
+</footer>
+
+<!-- Boss 詳細視窗 -->
+<div class="modal" id="bossModal" role="dialog" aria-modal="true" aria-labelledby="bmName" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card" id="bossModalCard"></div>
+</div>
+
+<canvas class="dust" id="dust" aria-hidden="true"></canvas>
+
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
