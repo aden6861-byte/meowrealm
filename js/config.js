@@ -26,7 +26,7 @@ window.SITE_CONFIG = {
 
   // 社群
   community: {
-    discord: "",
+    discord: "https://discord.gg/7pF2bnbAQS",
     social: "",        // 社群平台（YouTube / Facebook / Threads / 巴哈姆特等）
     socialName: "社群平台",
     bugReport: "https://github.com/aden6861-byte/meowrealm/issues/new?template=bug_report.yml",     // Bug 回報表單或 Discord 頻道連結
