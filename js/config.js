@@ -29,10 +29,10 @@ window.SITE_CONFIG = {
     discord: "",
     social: "",        // 社群平台（YouTube / Facebook / Threads / 巴哈姆特等）
     socialName: "社群平台",
-    bugReport: "",     // Bug 回報表單或 Discord 頻道連結
-    suggestion: "",    // 玩家建議
-    share: "",         // 心得分享
-    announcements: ""  // 開發者公告
+    bugReport: "https://github.com/aden6861-byte/meowrealm/issues/new?template=bug_report.yml",     // Bug 回報表單或 Discord 頻道連結
+    suggestion: "https://github.com/aden6861-byte/meowrealm/issues/new?template=suggestion.yml",    // 玩家建議
+    share: "https://github.com/aden6861-byte/meowrealm/discussions/categories/show-and-tell",         // 心得分享
+    announcements: "https://github.com/aden6861-byte/meowrealm/discussions/categories/announcements"  // 開發者公告
   },
 
   contactEmail: ""
