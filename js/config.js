@@ -22,7 +22,7 @@ window.SITE_CONFIG = {
   serverInfo: "",
 
   // 支持開發（外部支持平台，例如 Ko-fi、Buy Me a Coffee、綠界、Patreon 單次贊助頁）
-  supportUrl: "",
+  supportUrl: "https://ko-fi.com/wei_forge",
 
   // 社群
   community: {
