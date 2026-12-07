@@ -1,0 +1,30 @@
+name: 💡 玩家建議
+description: 想看到的新區域、新 Boss、新系統，或想調整的地方
+title: "[建議] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 建議類型
+      options:
+        - 新內容（區域、Boss、任務、裝備）
+        - 系統或玩法
+        - 數值平衡
+        - 介面與操作
+        - 啟動器或網站
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你的想法
+      description: 想要什麼？為什麼會讓遊戲更好玩？
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 目前玩的版本（選填）
+      placeholder: 例如 0.23.3

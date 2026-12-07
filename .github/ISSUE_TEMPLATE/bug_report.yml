@@ -1,0 +1,51 @@
+name: 🐞 Bug 回報
+description: 遊戲、啟動器或伺服器出現問題
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        謝謝你回報！資料越完整，越快找到原因。
+        遊戲異常結束時，請到啟動器左邊的「故障排除」按「複製診斷報告」，貼在下面（報告不含帳號資料）。
+  - type: input
+    id: version
+    attributes:
+      label: 遊戲版本
+      description: 啟動器首頁或遊戲主選單右下角顯示的版本
+      placeholder: 例如 0.23.3
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: 問題出在哪裡？
+      options:
+        - 遊戲內（任務、戰鬥、NPC、Boss 等）
+        - 啟動器（安裝、更新、無法開啟遊戲）
+        - 伺服器（開服、連線）
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 發生了什麼事？
+      description: 你看到的狀況，以及你原本預期會怎樣
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎麼重現？
+      description: 一步一步寫下怎麼做會出現這個問題（不知道可以留空）
+      placeholder: |
+        1. 到微光村找艾琳
+        2. 接下任務……
+        3. 出現……
+  - type: textarea
+    id: report
+    attributes:
+      label: 診斷報告或錯誤訊息
+      description: 啟動器「故障排除」→「複製診斷報告」後貼上；也可以貼截圖
+      render: text
